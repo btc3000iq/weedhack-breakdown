@@ -328,3 +328,8 @@ The first column records the SHA-256 of the original sample as received. The arc
 |-- README.md                                   # This dossier
 `-- CHANGELOG.md, CITATION.cff, LICENSE
 ```
+
+## Contributors
+
+- [zerovexz](https://github.com/zerovexz)
+- [btc3000iq](https://github.com/btc3000iq)
