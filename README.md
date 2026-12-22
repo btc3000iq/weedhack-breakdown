@@ -333,3 +333,7 @@ The first column records the SHA-256 of the original sample as received. The arc
 
 - [zerovexz](https://github.com/zerovexz)
 - [btc3000iq](https://github.com/btc3000iq)
+
+---
+
+See [CHANGELOG.md](CHANGELOG.md) for release notes and revision history.
