@@ -1,4 +1,4 @@
-# WeedHack / "Hide Item Frame": Two-Stage Loader Dossier
+# WeedHack Breakdown: The "Hide Item Frame" Two-Stage Loader
 
 > **Handling warning:** this repository ships decompiled malware source and archived sample JARs. Never compile or execute any of it. The material is kept solely for research, detection engineering, and documentation.
 

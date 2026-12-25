@@ -2,6 +2,12 @@
 
 Notable revisions to the WeedHack analysis repository.
 
+## v1.2.0 - 2026-12-25
+
+- Renamed the repository to `weedhack-breakdown`.
+- Updated the README title, citation metadata, and repository links for the new name.
+- No change to the underlying analysis.
+
 ## v1.1.0 - 2026-12-25
 
 - Rewrote the dossier and reorganised the tree into `stage1/`, `stage2/`, `artifacts/`, `tooling/`, and `docs/`.

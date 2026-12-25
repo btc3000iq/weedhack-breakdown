@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "Please cite this dossier when referencing the analysis."
 type: report
-title: "WeedHack / Hide Item Frame: Two-Stage Loader Dossier"
+title: "WeedHack Breakdown: The Hide Item Frame Two-Stage Loader"
 authors:
   - name: "zerovexz"
-repository-code: "https://github.com/zerovexz/weedhack-analysis"
-url: "https://github.com/zerovexz/weedhack-analysis"
+repository-code: "https://github.com/zerovexz/weedhack-breakdown"
+url: "https://github.com/zerovexz/weedhack-breakdown"
 abstract: "Reverse engineering dossier for the WeedHack two-stage Minecraft infostealer and RAT disguised as the Hide Item Frame Fabric mod, covering string decoding, Ethereum-based C2 resolution, Stage 1 sources, decompiled Stage 2 code, and archived sample JARs."
 keywords:
   - "reverse-engineering"
