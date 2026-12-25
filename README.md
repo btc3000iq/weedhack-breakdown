@@ -1,6 +1,6 @@
 # WeedHack Breakdown: The "Hide Item Frame" Two-Stage Loader
 
-> **Handling warning:** this repository ships decompiled malware source and archived sample JARs. Never compile or execute any of it. The material is kept solely for research, detection engineering, and documentation.
+> **Handling warning:** this repository contains decompiled malware source. Never compile or execute any of it. The sample binaries are not hosted here; see [`artifacts/samples/`](artifacts/samples/README.md). The material is kept solely for research, detection engineering, and documentation.
 
 ## Bottom line
 
@@ -18,7 +18,7 @@ A friend handed me `Hide_Item_Frame-1.0.32.jar` after their PC was compromised. 
 
 ## Chain of custody and tooling
 
-The original sample was shared privately after an infection and is archived read-only in `artifacts/samples/`. The JAR files in the repository are byte-identical in class content but carry an inert ZIP comment added during repository restructuring, so their container SHA-256 differs from the live sample hash noted in the IOC section.
+The original sample was shared privately after an infection. No sample binaries are hosted in this repository; their SHA-256 hashes are listed under [File hashes](#file-hashes).
 
 1. **Recaf + Vineflower** produced raw Java source from the Stage 1 JAR. That output sits in `stage1/original/` and keeps the names as recovered: `ExampleMod`, `ExampleMixin`, `Entrypoint`, `FabricAdapter`, `Helper`, and short obfuscated locals.
 2. A hand-cleaned copy sits in `stage1/deobfuscated/` with intent-revealing names:
@@ -263,9 +263,9 @@ The remaining one-letter classes in the package (`B`, `d`, `F`, `H`, `i`, `K`, `
 
 ### File hashes
 
-The first column records the SHA-256 of the original sample as received. The archived copies in `artifacts/` have an inert ZIP comment appended to the end-of-central-directory record, so the container bytes - and therefore the hashes - differ; their entry lists and decompressed class data are unchanged.
+The first column records the SHA-256 of the original sample as received. The second column is the copy used during analysis, which had an inert ZIP comment appended to the end-of-central-directory record, so its container hash differs while the entry list and class data are unchanged. Neither file is hosted here.
 
-| File | Original sample SHA-256 | Archived copy SHA-256 |
+| File | Original sample SHA-256 | Analysis copy SHA-256 |
 | --- | --- | --- |
 | `Hide_Item_Frame-1.0.32.jar` (Stage 1) | `2c35516cc63322142b89ec6dd3feab357005f4390b276880d5a61d4fd8e76242` | `909b35f6e2ac5f364a51305e9b9c7afd922438123e5f8f86c0a801b815c7ceb6` |
 | `Module.jar` (Stage 2) | `91b150fa49060acb1efd67cfe5e952580a36953d53c75491781cd8f0556e5508` | `1cb65d20544c7cb07e904c8595e22130f4b112752f8090290fa541d0729936e6` |
@@ -287,8 +287,7 @@ The first column records the SHA-256 of the original sample as received. The arc
 .
 |-- artifacts/
 |   `-- samples/
-|       |-- stage1/Hide_Item_Frame-1.0.32.jar   # Original malicious JAR (archived copy, do NOT run)
-|       `-- stage2/Module.jar                   # Stage 2 payload JAR (archived copy, do NOT run)
+|       `-- README.md                           # Why the binaries are not hosted, with hashes
 |-- stage1/
 |   |-- original/                               # Raw Recaf/Vineflower output
 |   |   `-- src/main/java/com/example/
@@ -315,8 +314,7 @@ The first column records the SHA-256 of the original sample as received. The arc
 |           |   `-- IMCL.java                   # In-memory ClassLoader (possible Stage 3)
 |           `-- dev/jnic/kWGlIS/
 |               |-- JNICLoader.java             # Native DLL extractor + LZMA decompressor
-|               |-- B.java, d.java, F.java ...  # LZMA implementation classes
-|               `-- lib/43072760-...391a.dat    # Compressed native DLLs (win-x64 + win-aarch64)
+|               `-- B.java, d.java, F.java ...  # LZMA implementation classes
 |-- tooling/
 |   `-- decoder/
 |       |-- StringDecoder.java                  # Standalone decoder
